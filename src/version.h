@@ -31,9 +31,9 @@
 */
 #define VSCPL2DRV_RPI_BMI08X_MAJOR_VERSION 2026
 #define VSCPL2DRV_RPI_BMI08X_MINOR_VERSION 12
-#define VSCPL2DRV_RPI_BMI08X_PATCH_VERSION 1
+#define VSCPL2DRV_RPI_BMI08X_PATCH_VERSION 2
 
-#define VSCPL2DRV_RPI_BMI08X_DISPLAY_VERSION "2026.12.1"
+#define VSCPL2DRV_RPI_BMI08X_DISPLAY_VERSION "2026.12.2"
 
 #define VSCPL2DRV_RPI_BMI08X_COPYRIGHT                                                                                 \
   "Copyright (C) 2000-2026 Ake Hedman and contributors, the VSCP project, "                                            \
